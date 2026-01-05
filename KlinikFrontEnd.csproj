@@ -1,0 +1,402 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{47B86582-CB27-4F41-850D-78F6FDADF6C9}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>KlinikFrontEnd</RootNamespace>
+    <AssemblyName>KlinikFrontEnd</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <TargetCulture>id-ID</TargetCulture>
+    <ProductName>SiKLINIK</ProductName>
+    <PublisherName>TUGAS DMB 4</PublisherName>
+    <ApplicationRevision>31</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <CreateDesktopShortcut>true</CreateDesktopShortcut>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <BootstrapperComponentsLocation>Relative</BootstrapperComponentsLocation>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>SecurityRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>2</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>6A1FD5A775572510D8E15EC8CD819A817C6CAA82</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>KlinikFrontEnd_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>true</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>true</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>Resources\klinik_icon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject>KlinikFrontEnd.Program</StartupObject>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Release\</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <Prefer32Bit>true</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Release\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.Extensions.Options, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>packages\Microsoft.Extensions.Options.8.0.0\lib\net462\Microsoft.Extensions.Options.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Speech" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="API\DTO\CreateMedicineTypeDTO.cs" />
+    <Compile Include="API\DTO\CreateMedicineUnitDTO.cs" />
+    <Compile Include="API\DTO\MedicalLetterDTO.cs" />
+    <Compile Include="API\DTO\MedicalRecordDTO.cs" />
+    <Compile Include="API\DTO\CreateMedicineDTO.cs" />
+    <Compile Include="API\DTO\PatientDTO.cs" />
+    <Compile Include="API\DTO\PatientRecordsQuery.cs" />
+    <Compile Include="API\DTO\PrescriptionDTO.cs" />
+    <Compile Include="API\DTO\PrescriptionPaymentDTO.cs" />
+    <Compile Include="API\DTO\UserLoginDTO.cs" />
+    <Compile Include="API\DTO\UserLoginResponseDTO.cs" />
+    <Compile Include="API\Endpoints\IAuthenticate.cs" />
+    <Compile Include="API\Endpoints\IDiagnoses.cs" />
+    <Compile Include="API\Endpoints\IMedicalLetter.cs" />
+    <Compile Include="API\Endpoints\IMedicalRecord.cs" />
+    <Compile Include="API\Endpoints\IMedicine.cs" />
+    <Compile Include="API\Endpoints\IMedicineType.cs" />
+    <Compile Include="API\Endpoints\IMedicineUnit.cs" />
+    <Compile Include="API\Endpoints\IPatient.cs" />
+    <Compile Include="API\Endpoints\IPrescription.cs" />
+    <Compile Include="API\Endpoints\IRegion.cs" />
+    <Compile Include="API\KlinikAPI.cs" />
+    <Compile Include="API\Models\CurrentNumbers.cs" />
+    <Compile Include="API\Models\Diagnose.cs" />
+    <Compile Include="API\Models\KlinikAPIResponse.cs" />
+    <Compile Include="API\Models\MedicalCertificate.cs" />
+    <Compile Include="API\Models\MedicalLetter.cs" />
+    <Compile Include="API\Models\MedicalRecord.cs" />
+    <Compile Include="API\Models\Medicine.cs" />
+    <Compile Include="API\Models\MedicineNote.cs" />
+    <Compile Include="API\Models\Patient.cs" />
+    <Compile Include="API\Models\Prescription.cs" />
+    <Compile Include="API\Models\PrescriptionDetail.cs" />
+    <Compile Include="API\Models\Region.cs" />
+    <Compile Include="API\Models\ResponseMeta.cs" />
+    <Compile Include="API\Models\MedicineUnit.cs" />
+    <Compile Include="API\Models\MedicineType.cs" />
+    <Compile Include="API\Models\ReverbMessage.cs" />
+    <Compile Include="API\Models\User.cs" />
+    <Compile Include="API\Models\UserRole.cs" />
+    <Compile Include="API\Models\UserRolePivot.cs" />
+    <Compile Include="FormDialog\AdvancedAssesementFormDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDialog\AdvancedAssesementFormDialog.Designer.cs">
+      <DependentUpon>AdvancedAssesementFormDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDialog\DoctorPrescriptionFormDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDialog\DoctorPrescriptionFormDialog.Designer.cs">
+      <DependentUpon>DoctorPrescriptionFormDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDialog\MedicinePaymentDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDialog\MedicinePaymentDialog.Designer.cs">
+      <DependentUpon>MedicinePaymentDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDialog\PatientFormDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDialog\PatientFormDialog.Designer.cs">
+      <DependentUpon>PatientFormDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDialog\PatientRecordHistoryDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDialog\PatientRecordHistoryDialog.Designer.cs">
+      <DependentUpon>PatientRecordHistoryDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDialog\RegisterFormDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDialog\RegisterFormDialog.Designer.cs">
+      <DependentUpon>RegisterFormDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDialog\SearchPatientDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDialog\SearchPatientDialog.Designer.cs">
+      <DependentUpon>SearchPatientDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDialog\Settings\MedicineSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDialog\Settings\MedicineSettingDialog.Designer.cs">
+      <DependentUpon>MedicineSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDialog\Settings\MedicineTypeSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDialog\Settings\MedicineTypeSettingDialog.Designer.cs">
+      <DependentUpon>MedicineTypeSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDialog\Settings\MedicineUnitSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDialog\Settings\MedicineUnitSettingDialog.Designer.cs">
+      <DependentUpon>MedicineUnitSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDialog\Settings\PatientSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDialog\Settings\PatientSettingDialog.Designer.cs">
+      <DependentUpon>PatientSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormDialog\Settings\PrinterSettingDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDialog\Settings\PrinterSettingDialog.Designer.cs">
+      <DependentUpon>PrinterSettingDialog.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainMenuForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainMenuForm.Designer.cs">
+      <DependentUpon>MainMenuForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GlobalVariables.cs" />
+    <Compile Include="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Utils\DailyMedicineConsumptionPrintUtility.cs" />
+    <Compile Include="Utils\LaravelReverbWebsocket.cs" />
+    <Compile Include="Utils\MedicalCertificatePrintUtility.cs" />
+    <Compile Include="Utils\PrintUtility.cs" />
+    <EmbeddedResource Include="FormDialog\AdvancedAssesementFormDialog.resx">
+      <DependentUpon>AdvancedAssesementFormDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDialog\DoctorPrescriptionFormDialog.resx">
+      <DependentUpon>DoctorPrescriptionFormDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDialog\MedicinePaymentDialog.resx">
+      <DependentUpon>MedicinePaymentDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDialog\PatientFormDialog.resx">
+      <DependentUpon>PatientFormDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDialog\PatientRecordHistoryDialog.resx">
+      <DependentUpon>PatientRecordHistoryDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDialog\RegisterFormDialog.resx">
+      <DependentUpon>RegisterFormDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDialog\SearchPatientDialog.resx">
+      <DependentUpon>SearchPatientDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDialog\Settings\MedicineSettingDialog.resx">
+      <DependentUpon>MedicineSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDialog\Settings\MedicineTypeSettingDialog.resx">
+      <DependentUpon>MedicineTypeSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDialog\Settings\MedicineUnitSettingDialog.resx">
+      <DependentUpon>MedicineUnitSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDialog\Settings\PatientSettingDialog.resx">
+      <DependentUpon>PatientSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDialog\Settings\PrinterSettingDialog.resx">
+      <DependentUpon>PrinterSettingDialog.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainMenuForm.resx">
+      <DependentUpon>MainMenuForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="KlinikFrontEnd_TemporaryKey.pfx" />
+    <None Include="Properties\DataSources\KlinikFrontEnd.API.Models.Medicine.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="CSCore">
+      <Version>1.2.1.2</Version>
+    </PackageReference>
+    <PackageReference Include="Newtonsoft.Json.Schema">
+      <Version>4.0.1</Version>
+    </PackageReference>
+    <PackageReference Include="Refit">
+      <Version>8.0.0</Version>
+    </PackageReference>
+    <PackageReference Include="Refit.Newtonsoft.Json">
+      <Version>7.1.2</Version>
+    </PackageReference>
+    <PackageReference Include="WebSocketSharp-netstandard">
+      <Version>1.0.1</Version>
+    </PackageReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Storage\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Microsoft.Office.Core">
+      <Guid>{2DF8D04C-5BFA-101B-BDE5-00AA0044DE52}</Guid>
+      <VersionMajor>2</VersionMajor>
+      <VersionMinor>8</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="Microsoft.Office.Interop.Word">
+      <Guid>{00020905-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>8</VersionMajor>
+      <VersionMinor>7</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="VBIDE">
+      <Guid>{0002E157-0000-0000-C000-000000000046}</Guid>
+      <VersionMajor>5</VersionMajor>
+      <VersionMinor>3</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>primary</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\footer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\header.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\header-logo.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\sign.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\header-logo-transparent.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\klinik_icon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\klinik_icon.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\1.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
